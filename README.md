@@ -1,22 +1,19 @@
 ### Hi there 👋
 
-<img align="right" alt="GIF" src="asic.jpg?raw=true" width="400" height="400">
-  
+<img align="right" alt="ASIC" src="asic.jpg?raw=true" width="400" height="400">
+
 **About Me**
 
-I am [Rodrigo](https://inf.ufrgs.br/~rnwuerdig/) - a Ph.D. Researcher in electrical engineering at KU Leuven who loves to learn how everything works. I consider myself a creative thinker who enjoys exploring diverse fields and sharing my ideas. Throughout my journey, I have gained valuable experience in academia and innovative startups. 
+I'm Rodrigo, a Ph.D. researcher in electrical engineering at KU Leuven who loves figuring out how things work. My background spans academia and innovative startups, and I enjoy exploring new fields and sharing ideas.
 
-As an active member of the IEEE Circuits and Systems Society and the Electron Devices Society, I am committed to advancing the field of microelectronics.
+I'm an active member of the IEEE Circuits and Systems Society and the Electron Devices Society.
 
 **Interests**
 
-Here are the key areas I'm passionate about:
-
 - Low-power and mixed-signal circuits
-- Application-Specific Integrated Circuits (ASIC)
-- Amateur Radios (ON3RNW PU3RNW)
-- Field-Programmable Gate Arrays (FPGAs)
+- ASIC design
+- FPGAs
 - Hardware security
+- Amateur radio
 
----- 
-
+----
